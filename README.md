@@ -11,24 +11,24 @@ Em vez de um único prompt gigante, o **Video Master** usa uma **skill orquestra
 ### Opção 1: Peça para a sua IA instalar (Zero Código)
 Copie e envie esta mensagem para o seu agente (Antigravity, Claude Code, Cursor ou Codex):
 
-> **"Instale o plugin/skills do repositório `https://github.com/SEU-USUARIO/video-master` seguindo as instruções do README."**
+> **"Instale o plugin/skills do repositório `https://github.com/rodrigomesquita58-ctrl/video-master` seguindo as instruções do README."**
 
 ### Opção 2: Via `npx skills` (Claude Code / Codex / compatíveis)
 ```bash
-npx skills add SEU-USUARIO/video-master
+npx skills add rodrigomesquita58-ctrl/video-master
 ```
 
 ### Opção 3: Script de Instalação (Antigravity / Local)
 
 **Windows (PowerShell):**
 ```powershell
-git clone https://github.com/SEU-USUARIO/video-master.git "$env:USERPROFILE\.gemini\config\plugins\video-master"
+git clone https://github.com/rodrigomesquita58-ctrl/video-master.git "$env:USERPROFILE\.gemini\config\plugins\video-master"
 ```
 *(Ou rode `./install.ps1` dentro da pasta clonada.)*
 
 **macOS / Linux:**
 ```bash
-git clone https://github.com/SEU-USUARIO/video-master.git "$HOME/.gemini/config/plugins/video-master"
+git clone https://github.com/rodrigomesquita58-ctrl/video-master.git "$HOME/.gemini/config/plugins/video-master"
 ```
 *(Ou rode `./install.sh` dentro da pasta clonada.)*
 
