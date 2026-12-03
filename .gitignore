@@ -1,0 +1,23 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Dependencies & Build
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+dist/
+out/
+build/
+
+# Media & Temp Renders
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+.env
+.env.local

@@ -1,0 +1,19 @@
+{
+  "name": "video-master",
+  "version": "1.0.0",
+  "description": "Suite modular de skills de IA para produção, edição, motion graphics, cortes 9:16, B-roll, clonagem de estrutura viral e áudio/voz.",
+  "author": "video-master",
+  "license": "MIT",
+  "skills": [
+    "skills/video-master",
+    "skills/talking-head-edit",
+    "skills/shorts-repurpose",
+    "skills/remotion-motion",
+    "skills/hyperframes-html-video",
+    "skills/viral-clone-dsl",
+    "skills/collage-broll",
+    "skills/davinci-resolve",
+    "skills/audio-voice",
+    "skills/skill-importer"
+  ]
+}

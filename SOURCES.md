@@ -1,0 +1,29 @@
+# 📚 Sources & Credits
+
+O **Video Master** organiza fluxos de trabalho, integrações e boas práticas inspiradas pela comunidade open-source de vídeo com IA. Cada ferramenta externa mantém sua própria licença e direitos autorais nos respectivos repositórios abaixo.
+
+## Edição Talking-Head, Vlogs & Automação
+- [tenfoldmarc/video-edit-skill](https://github.com/tenfoldmarc/video-edit-skill) — Primeira passada de edição talking-head, remoção de pausas/retakes, `-14 LUFS`, SRT e Reels.
+- [feitangyuan/onetake](https://github.com/feitangyuan/onetake) — Edição de vídeos em tomada única com corte de silêncios, zooms dinâmicos e legendas sincronizadas.
+- [rtadewald/agent-video-editor](https://github.com/rtadewald/agent-video-editor) — Editor de vídeo completo operado por agente (cortes, 9:16, trilha, legendas e revisão local).
+- [Rajbharti06/Ultimate-Video-Editing-Skills](https://github.com/Rajbharti06/Ultimate-Video-Editing-Skills) — Coleção de skills de edição de vídeo.
+- [appariciojunior/video-editor-skills](https://github.com/appariciojunior/video-editor-skills) — Cortes por transcrição e ritmo de vlog no DaVinci Resolve.
+
+## Cortes Curtos (9:16) & Clonagem Viral
+- [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) — Transformação de vídeos longos em cortes verticais 9:16 com reenquadramento e legendas dinâmicas.
+- [hypit-ai/hypit](https://github.com/hypit-ai/hypit) — DSL de vídeo para agentes, edição ancorada em palavras, clonagem de estrutura e variações em lote *(atenção à licença Apache 2.0 modificada do projeto original para uso comercial/multi-tenant)*.
+
+## Motion Graphics, Animação & Vídeo Programático
+- [remotion-dev/skills](https://github.com/remotion-dev/skills) — Skills oficiais do Remotion para renderização de vídeos em React/TypeScript.
+- [haidrrrry/claude-remotion-skill](https://github.com/haidrrrry/claude-remotion-skill) — Integração de agentes ao Remotion para motion graphics e efeitos visuais programáticos.
+- [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) — Princípios profissionais de motion design, curvas de aceleração e transições fluidas.
+- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) — Framework agent-native para gerar e renderizar vídeos MP4 via HTML, CSS e JavaScript.
+- [pyang5166/gbro-collage-broll](https://github.com/pyang5166/gbro-collage-broll) — Criação de B-roll em estilo colagem digital e recorte de papel animado.
+
+## Áudio & Voz
+- [fishaudio/fish-audio-plugin](https://github.com/fishaudio/fish-audio-plugin) — Plugin oficial da Fish Audio para TTS, clonagem de voz e processamento de áudio.
+
+## Listas Curadas & Descoberta
+- [zhuyansen/awesome-claude-video-skills](https://github.com/zhuyansen/awesome-claude-video-skills) — Awesome list de skills de vídeo para agentes.
+- [GitHub Topic: ai-filmmaking](https://github.com/topics/ai-filmmaking)
+- [GitHub Topic: video-generation-skill](https://github.com/topics/video-generation-skill)
