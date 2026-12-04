@@ -22,6 +22,7 @@ Read **only** the `SKILL.md` file(s) needed for the current task (located in sib
 | Animated digital collage / paper-cutout B-roll from static images, screenshots, or clippings | `../collage-broll/SKILL.md` |
 | Transcript-based cutting, timeline markers, and vlog pacing inside DaVinci Resolve | `../davinci-resolve/SKILL.md` |
 | Text-to-speech (TTS), voice cloning, narration, or audio cleanup/mastering (Fish Audio + FFmpeg) | `../audio-voice/SKILL.md` |
+| Generative realistic motion, text-to-video or image-to-video with free-first Agnes models | `../pavo-agnes-video/SKILL.md` |
 | Import a new GitHub video/audio skill into Video Master or author a new module from scratch | `../skill-importer/SKILL.md` |
 
 ## Mandatory Voice Quality Gate (No Silent Downgrade)
@@ -74,3 +75,7 @@ Read **only** the `SKILL.md` file(s) needed for the current task (located in sib
 ## Cost-aware 3D routing
 
 Evaluate `threejs-motion` before paid video generation for suitable procedural 3D, technology, infographic, product and stylized storyboard shots. Combine with Remotion/HyperFrames or FFmpeg when verified compatible. Do not force 3D on realistic human footage or promise zero compute cost; preserve all quality gates and disclose rendering limitations.
+
+## Free-first generative video routing
+
+For shots requiring realistic generative motion, evaluate Pavo / Agnes AI first via `../pavo-agnes-video/SKILL.md` and verify actual free availability, authorized access and output quality. Use Three.js or other programmatic tools first for suitable procedural shots. Do not assume a free API exists or incur unapproved costs. Preserve all existing quality and security gates.
