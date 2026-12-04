@@ -35,3 +35,7 @@ Consolidates best practices from `video-edit-skill`, `OneTake`, `agent-video-edi
 - `output/<name>_edited.mp4`
 - `output/<name>.srt`
 - `output/<name>_edl.json` (so the user can tweak cuts without re-transcribing)
+
+## Mandatory Typography & Caption Quality Gate
+
+Follow the full typography and caption quality gate in `../video-master/SKILL.md` whenever creating, styling or rendering on-screen text. Do not finalize a render with oversized, clipped, overlapping or unvalidated captions. Preserve the user's requested caption behavior and intentional artistic styling.
