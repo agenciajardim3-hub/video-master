@@ -24,3 +24,7 @@ Integrates [hypit-ai/hypit](https://github.com/hypit-ai/hypit) concepts and CLI 
    - Replace script/hooks, voiceover (via `audio-voice`), or B-roll assets (via `collage-broll` / stock / user clips).
    - Re-align all anchored visual events to the new word timestamps automatically.
    - Render variants in parallel to `output/variants/variant_01.mp4`, etc.
+
+## Mandatory Typography & Caption Quality Gate
+
+Follow the full typography and caption quality gate in `../video-master/SKILL.md` whenever creating, styling or rendering on-screen text. Do not finalize a render with oversized, clipped, overlapping or unvalidated captions. Preserve the user's requested caption behavior and intentional artistic styling.
