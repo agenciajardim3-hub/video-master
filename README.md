@@ -60,6 +60,7 @@ If a user asks you to install this repository:
 | **`davinci-resolve`** | Cortes por transcrição e ritmo de vlog integrados ao DaVinci Resolve | `appariciojunior/video-editor-skills` |
 | **`audio-voice`** | Narração (TTS), clonagem de voz e tratamento de áudio com Fish Audio + FFmpeg | `fishaudio/fish-audio-plugin` |
 | **`threejs-motion`** | Animação 3D/2.5D programática, cenas, partículas, produtos e câmera com renderização local quando disponível | Three.js + FFmpeg / Remotion |
+| **`pavo-agnes-video`** | Geração de vídeo realista com prioridade para modelos gratuitos da Agnes na Pavo, quando disponíveis | Pavo / Agnes AI |
 | **`skill-importer`** | ➕ Importa novas skills de repositórios do GitHub ou cria módulos novos e registra no `video-master` | Expansão contínua |
 
 ---
