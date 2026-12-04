@@ -27,3 +27,7 @@ Apply these principles so animations feel crafted by a senior motion designer ra
 - **Visual hierarchy:** One focal movement per beat. Contrast bold typography scale with generous whitespace.
 - **Subtle secondary motion:** Pair opacity + small translation (`16–32px`) + slight scale (`0.96 → 1.0`) rather than giant zooms or bouncy overshoots everywhere.
 - **Sound design hooks:** Leave clean frame markers where whooshes, clicks, or hits should land.
+
+## Mandatory Typography & Caption Quality Gate
+
+Follow the full typography and caption quality gate in `../video-master/SKILL.md` whenever creating, styling or rendering on-screen text. Do not finalize a render with oversized, clipped, overlapping or unvalidated captions. Preserve the user's requested caption behavior and intentional artistic styling.
