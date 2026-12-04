@@ -14,6 +14,7 @@ O **Video Master** organiza fluxos de trabalho, integrações e boas práticas i
 - [hypit-ai/hypit](https://github.com/hypit-ai/hypit) — DSL de vídeo para agentes, edição ancorada em palavras, clonagem de estrutura e variações em lote *(atenção à licença Apache 2.0 modificada do projeto original para uso comercial/multi-tenant)*.
 
 ## Motion Graphics, Animação & Vídeo Programático
+- [Three.js](https://github.com/mrdoob/three.js) — Biblioteca 3D JavaScript (MIT); [documentação oficial](https://threejs.org/docs/).
 - [remotion-dev/skills](https://github.com/remotion-dev/skills) — Skills oficiais do Remotion para renderização de vídeos em React/TypeScript.
 - [haidrrrry/claude-remotion-skill](https://github.com/haidrrrry/claude-remotion-skill) — Integração de agentes ao Remotion para motion graphics e efeitos visuais programáticos.
 - [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) — Princípios profissionais de motion design, curvas de aceleração e transições fluidas.
