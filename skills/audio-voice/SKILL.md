@@ -12,6 +12,16 @@ Integrates [fishaudio/fish-audio-plugin](https://github.com/fishaudio/fish-audio
 - Cloning a voice or using an existing Fish Audio voice model.
 - Cleaning up recorded audio, normalizing loudness (`-14 LUFS`), or mixing background music with voice ducking.
 
+## Mandatory Voice Quality Gate (No Silent Downgrade)
+
+- Use professional, natural neural TTS for generated narration. Default language: Brazilian Portuguese (pt-BR), unless the user requests otherwise. Preserve original recorded speech when editing unless replacement is requested.
+- Never silently substitute basic or robotic TTS (e.g. eSpeak, Festival, pyttsx3 or basic OS voices) for professional neural narration.
+- If the preferred neural provider fails or is unavailable, check another available professional neural provider, respecting credentials, privacy, and approval requirements for paid calls. Do not assume a provider is accessible.
+- If no suitable neural voice is available, stop the narration stage, explain the blocker and ask whether to proceed with a silent/unnarrated version or supply recorded audio. Never present an unapproved low-quality substitute as a completed narrated video.
+- Before final rendering, review an actual audio sample for naturalness, pronunciation, prosody, emotion, pacing and artifacts. If listening or equivalent meaningful quality verification is unavailable, disclose this and do not claim the voice passed. Regenerate or seek approval before finalizing unresolved narration.
+- A deliberately robotic voice is permitted only when expressly requested as an artistic effect.
+- This gate overrides any conflicting fallback or completion instruction in other modules.
+
 ## Fish Audio Workflow (TTS & Voice Cloning)
 1. **Authentication (on demand):**
    - Check for `FISH_API_KEY` in the environment (or `.env`). If missing, ask the user to provide their Fish Audio API key from `fish.audio`. Never hardcode keys in committed files.
