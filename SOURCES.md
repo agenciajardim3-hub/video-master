@@ -31,3 +31,9 @@ O **Video Master** organiza fluxos de trabalho, integrações e boas práticas i
 
 ## Geração de vídeo
 - [Pavo / Agnes AI](https://app.pavo-ai.work/) — geração de vídeo; disponibilidade gratuita e termos devem ser verificados no momento de uso.
+
+## Provedores opcionais
+- [ElevenLabs](https://elevenlabs.io/docs/) — TTS neural; verificar plano e licença.
+- [MiniMax](https://platform.minimax.io/) — áudio/vídeo; verificar acesso e custo.
+- [WAN](https://github.com/Wan-Video) — modelos de vídeo, verificar requisitos e licença.
+- O OmniRoute é opcional; consulte a documentação da instância instalada pelo usuário.
