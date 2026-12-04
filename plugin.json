@@ -1,6 +1,6 @@
 {
   "name": "video-master",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Suite modular de skills de IA para produção, edição, motion graphics, cortes 9:16, B-roll, clonagem de estrutura viral e áudio/voz. Inclui animação 3D programática com Three.js.",
   "author": "video-master",
   "license": "MIT",
@@ -15,6 +15,7 @@
     "skills/davinci-resolve",
     "skills/audio-voice",
     "skills/skill-importer",
-    "skills/threejs-motion"
+    "skills/threejs-motion",
+    "skills/pavo-agnes-video"
   ]
 }
