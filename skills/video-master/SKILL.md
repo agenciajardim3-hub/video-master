@@ -16,6 +16,7 @@ Read **only** the `SKILL.md` file(s) needed for the current task (located in sib
 | Cut silences, remove filler words ("uh/um"), retakes, `-14 LUFS`, dynamic zoom, SRT captions, talking-head/vlog/podcast first-pass edit | `../talking-head-edit/SKILL.md` |
 | Turn long videos (podcasts, lives, classes) into vertical `9:16` Reels/Shorts/TikToks with auto-reframing and dynamic captions | `../shorts-repurpose/SKILL.md` |
 | Programmatic motion graphics, React/TypeScript video rendering, data-driven animations, professional easing & motion design | `../remotion-motion/SKILL.md` |
+| Economical procedural 3D/2.5D scenes, products, particles, maps, storyboard motion and camera choreography | `../threejs-motion/SKILL.md` |
 | Lightweight HTML/CSS/JS video rendering to MP4 via CLI (`npx hyperframes`) | `../hyperframes-html-video/SKILL.md` |
 | Deconstruct/clone a reference viral video structure, word-anchored editing, batch variant generation (`hypit`) | `../viral-clone-dsl/SKILL.md` |
 | Animated digital collage / paper-cutout B-roll from static images, screenshots, or clippings | `../collage-broll/SKILL.md` |
@@ -69,3 +70,7 @@ Read **only** the `SKILL.md` file(s) needed for the current task (located in sib
 - Default to real scene action when the storyboard implies action and supported video generation is available. For still-photo tributes or intentionally static documentary shots, restrained camera movement may be the appropriate choice. Do not apply identical zooms/pans to every frame or pass a slideshow off as fully animated video.
 - If true image-to-video generation is unavailable, try supported local compositing, layered parallax, masking, motion graphics or other meaningful motion. Do not invent motion or access to a video model. Disclose the actual animation method and any material downgrade; obtain approval before substituting a zoom-only slideshow for requested real animation.
 - Maintain requested per-shot and final aspect ratio, shot timing, coherent transitions, audio sync and existing voice/typography quality gates. Review rendered motion at representative points and cuts for jitter, warping, identity drift, distracting zooms, clipping and static holds. Fix defects when possible; state unverified checks honestly.
+
+## Cost-aware 3D routing
+
+Evaluate `threejs-motion` before paid video generation for suitable procedural 3D, technology, infographic, product and stylized storyboard shots. Combine with Remotion/HyperFrames or FFmpeg when verified compatible. Do not force 3D on realistic human footage or promise zero compute cost; preserve all quality gates and disclose rendering limitations.
