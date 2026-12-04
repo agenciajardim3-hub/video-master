@@ -32,3 +32,7 @@ Inspired by `Lemo Opuscar` and vertical clipping workflows.
 ## Deliverables
 - `output/shorts/clip_01_<slug>.mp4` (+ `.srt`)
 - `output/shorts/clips_summary.md` (titles, hooks, suggested descriptions/hashtags)
+
+## Mandatory Typography & Caption Quality Gate
+
+Follow the full typography and caption quality gate in `../video-master/SKILL.md` whenever creating, styling or rendering on-screen text. Do not finalize a render with oversized, clipped, overlapping or unvalidated captions. Preserve the user's requested caption behavior and intentional artistic styling.
