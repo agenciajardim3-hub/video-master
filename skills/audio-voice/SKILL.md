@@ -41,3 +41,7 @@ Integrates [fishaudio/fish-audio-plugin](https://github.com/fishaudio/fish-audio
 ## Deliverables
 - `output/audio/<name>_voice.wav` (or `.mp3`)
 - `output/audio/<name>_mixed.wav` (if music/SFX mixed)
+
+## Autonomous Execution and Storyboard Motion
+
+Apply the mandatory Autonomous Production & Storyboard Animation rules in `../video-master/SKILL.md`. Execute authorized supported steps directly before requesting manual intervention; preserve required approvals. When handling storyboard scenes, choose meaningful motion appropriate to the shot, not automatic uniform zoom. Disclose actual capabilities, fallback methods and unresolved validation.
