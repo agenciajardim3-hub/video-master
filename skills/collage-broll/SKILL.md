@@ -23,3 +23,7 @@ Inspired by [pyang5166/gbro-collage-broll](https://github.com/pyang5166/gbro-col
 
 ## Deliverables
 - `output/broll/<scene_name>.mp4` (matching the main project's resolution and FPS)
+
+## Mandatory Typography & Caption Quality Gate
+
+Follow the full typography and caption quality gate in `../video-master/SKILL.md` whenever creating, styling or rendering on-screen text. Do not finalize a render with oversized, clipped, overlapping or unvalidated captions. Preserve the user's requested caption behavior and intentional artistic styling.
