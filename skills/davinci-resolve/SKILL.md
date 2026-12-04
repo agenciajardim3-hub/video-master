@@ -25,3 +25,7 @@ Inspired by [appariciojunior/video-editor-skills](https://github.com/apparicioju
 - Keep talking-head beats tight (`0.1s` pre/post roll around speech).
 - Insert a visual pattern interrupt marker (B-roll, zoom, graphic, or angle cut) every `4–8 seconds` for fast-paced vlogs, or `10–15 seconds` for educational YouTube videos.
 - Export companion `.srt` subtitles ready to drag onto Resolve's Subtitle Track.
+
+## Mandatory Typography & Caption Quality Gate
+
+Follow the full typography and caption quality gate in `../video-master/SKILL.md` whenever creating, styling or rendering on-screen text. Do not finalize a render with oversized, clipped, overlapping or unvalidated captions. Preserve the user's requested caption behavior and intentional artistic styling.
