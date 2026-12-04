@@ -37,3 +37,7 @@ Integrates [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) f
 ## Tips
 - If the user already has a web page, CSS design system, or SVG assets, HyperFrames is usually the fastest path to turning them into a pixel-perfect `.mp4`.
 - Combine with `audio-voice` to add Fish Audio narration and mux with FFmpeg after rendering.
+
+## Mandatory Typography & Caption Quality Gate
+
+Follow the full typography and caption quality gate in `../video-master/SKILL.md` whenever creating, styling or rendering on-screen text. Do not finalize a render with oversized, clipped, overlapping or unvalidated captions. Preserve the user's requested caption behavior and intentional artistic styling.
