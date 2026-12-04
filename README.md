@@ -1,8 +1,52 @@
-# 🎬 VIDEO MASTER
+# 🎬 VIDEO MASTER v1.4.0
 
 Uma suite modular e expansível de **Agent Skills** para produção completa de vídeo e áudio com IA — compatível com **Antigravity**, **Claude Code**, **Cursor** e **Codex**.
 
 Em vez de um único prompt gigante, o **Video Master** usa uma **skill orquestradora (`video-master`)** que aciona apenas os módulos necessários sob demanda, mantendo o contexto limpo e permitindo adicionar novas skills do GitHub a qualquer momento.
+
+---
+
+## Como usar — com ou sem OmniRoute
+
+**Não é necessário instalar OmniRoute, contratar VPS, usar Docker ou criar conta em todas as IAs.** A Video Master é uma coleção de instruções para agentes; a execução depende das ferramentas e permissões do ambiente. Comece com uma IA que consiga ler a skill, acessar arquivos e executar ferramentas de produção. Contas externas só são necessárias quando a tarefa realmente usa aquele provedor.
+
+### Comece em 3 passos
+1. Instale as skills pelo método compatível com seu agente, ou peça que consulte o repositório e carregue o orquestrador e os módulos necessários. Consultar o GitHub não equivale a instalar permanentemente a skill.
+2. Envie seu vídeo, storyboard ou tema.
+3. Diga: **Use a Video Master no modo automático e gratuito, sem OmniRoute.** O agente deve detectar recursos disponíveis, executar o que puder e informar bloqueios reais.
+
+### IAs e serviços recomendados (escolha apenas os necessários)
+
+| Finalidade | Provedores candidatos | Como acessar sem OmniRoute |
+| --- | --- | --- |
+| Planejamento e roteiro | IA do próprio agente; [Gemini](https://ai.google.dev/), [Groq](https://console.groq.com/), [Cerebras](https://cloud.cerebras.ai/), [OpenRouter](https://openrouter.ai/) | Ferramenta nativa ou API própria; verificar modelo e franquia |
+| Imagens | Ferramenta nativa, [FLUX](https://github.com/black-forest-labs/flux), [Pollinations](https://pollinations.ai/), Gemini | Local, ferramenta nativa ou API oficial compatível |
+| Vídeos realistas | [Pavo / Agnes](https://app.pavo-ai.work/), [MiniMax](https://platform.minimax.io/), [WAN](https://github.com/Wan-Video) | Interface autorizada, API oficial disponível ou modelo local |
+| Narração neural PT-BR | [ElevenLabs](https://elevenlabs.io/), [MiniMax Speech](https://platform.minimax.io/), [Fish Audio](https://fish.audio/), modelos neurais locais | Conta/API própria ou execução local; validar voz e licença |
+| Animação 3D e 2.5D | [Three.js](https://threejs.org/) | Node.js e renderizador WebGL compatível |
+| Motion graphics | [Remotion](https://www.remotion.dev/), [HyperFrames](https://github.com/heygen-com/hyperframes) | Instalação sob demanda, conforme licença |
+| Edição, áudio, MP4 | [FFmpeg](https://ffmpeg.org/) | Executável local ou ambiente com capacidade de renderização |
+
+Não é obrigatório possuir nenhuma conta específica. Para editar vídeos existentes, FFmpeg e ferramentas de transcrição podem ser suficientes. Para cenas programáticas, Three.js pode evitar a necessidade de geradores de vídeo. Para narração, escolha um único provedor neural adequado. Planos gratuitos, APIs, créditos, limites e direitos comerciais variam; confirme no momento de uso. Gratuito na interface web não significa API gratuita. ElevenLabs gratuito não autoriza uso comercial conforme seus termos divulgados; verifique a licença vigente. Não há garantia de franquias gratuitas recorrentes de MiniMax, Fish Audio ou Pavo. Custos locais de infraestrutura e processamento podem existir.
+
+### Modos de execução
+
+| Comando | Comportamento |
+| --- | --- |
+| Automático (padrão) | Detecta recursos nativos, diretos, locais e gateway opcional; sem cobranças adicionais por padrão |
+| Direto / sem OmniRoute | Usa ferramentas nativas, APIs próprias e renderizadores locais, sem gateway |
+| OmniRoute | Prioriza rotas verificadas da instância do próprio usuário |
+| Gratuito (padrão de custo) | Bloqueia chamadas com custo adicional ou custo não verificável |
+| Local | Sem inferência externa; usa ferramentas e modelos locais disponíveis |
+| Premium | Serviços pagos somente com orçamento e aprovação explícitos |
+
+Roteamento e custo são independentes: diga, por exemplo, "Use a Video Master com OmniRoute, no modo gratuito". A preferência pode ser salva de forma privada quando o agente suportar persistência.
+
+### OmniRoute (opcional, somente para quem já deseja usar um gateway)
+
+Configure no seu ambiente privado a URL e a chave, por exemplo pelas variáveis de convenção da Video Master `VIDEOMASTER_GATEWAY_URL` e `VIDEOMASTER_GATEWAY_API_KEY`. Elas não são variáveis nativas garantidas do OmniRoute. Use a documentação da sua instalação para descobrir os endpoints, modelos e modalidades realmente disponíveis. Rotas sugeridas (não são rotas nativas garantidas): `videomaster-free-text`, `videomaster-free-image`, `videomaster-free-video`, `videomaster-free-tts`, `videomaster-free-audio`. Confirme que inclusive os fallbacks do gateway não cobram antes de executar uma chamada gratuita. Se uma modalidade não estiver disponível, use alternativa direta autorizada ou informe a limitação. Nunca publique tokens, chaves ou endereços privados no GitHub.
+
+Veja [o módulo de roteamento universal](skills/ai-provider-routing/SKILL.md). Nenhuma conta pessoal do autor é compartilhada com quem instala esta skill.
 
 ---
 
@@ -58,9 +102,10 @@ If a user asks you to install this repository:
 | **`viral-clone-dsl`** | Desconstrói vídeos de referência, edição ancorada em palavras e geração de variações em lote | `hypit-ai/hypit` |
 | **`collage-broll`** | Gera cenas de apoio (B-roll) em estilo colagem digital / recorte de papel animado a partir de imagens e prints | `GBRO Collage B-Roll` |
 | **`davinci-resolve`** | Cortes por transcrição e ritmo de vlog integrados ao DaVinci Resolve | `appariciojunior/video-editor-skills` |
-| **`audio-voice`** | Narração (TTS), clonagem de voz e tratamento de áudio com Fish Audio + FFmpeg | `fishaudio/fish-audio-plugin` |
+| **`audio-voice`** | Narração (TTS), clonagem de voz e tratamento de áudio com ElevenLabs, MiniMax Speech, Fish Audio + FFmpeg | `fishaudio/fish-audio-plugin` |
 | **`threejs-motion`** | Animação 3D/2.5D programática, cenas, partículas, produtos e câmera com renderização local quando disponível | Three.js + FFmpeg / Remotion |
 | **`pavo-agnes-video`** | Geração de vídeo realista com prioridade para modelos gratuitos da Agnes na Pavo, quando disponíveis | Pavo / Agnes AI |
+| **`ai-provider-routing`** | Roteamento universal de IA, modo gratuito, direto, local e OmniRoute opcional | Provedores nativos e APIs oficiais |
 | **`skill-importer`** | ➕ Importa novas skills de repositórios do GitHub ou cria módulos novos e registra no `video-master` | Expansão contínua |
 
 ---
