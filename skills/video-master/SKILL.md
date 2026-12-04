@@ -23,6 +23,7 @@ Read **only** the `SKILL.md` file(s) needed for the current task (located in sib
 | Transcript-based cutting, timeline markers, and vlog pacing inside DaVinci Resolve | `../davinci-resolve/SKILL.md` |
 | Text-to-speech (TTS), voice cloning, narration, or audio cleanup/mastering (Fish Audio + FFmpeg) | `../audio-voice/SKILL.md` |
 | Generative realistic motion, text-to-video or image-to-video with free-first Agnes models | `../pavo-agnes-video/SKILL.md` |
+| Universal native/direct/local AI provider discovery, free-first routing and optional OmniRoute | `../ai-provider-routing/SKILL.md` |
 | Import a new GitHub video/audio skill into Video Master or author a new module from scratch | `../skill-importer/SKILL.md` |
 
 ## Mandatory Voice Quality Gate (No Silent Downgrade)
@@ -83,3 +84,7 @@ For shots requiring realistic generative motion, evaluate Pavo / Agnes AI first 
 ## Neural voice provider routing
 
 Evaluate ElevenLabs first for eligible professional narration using the quota and licensing rules in `../audio-voice/SKILL.md`. Free credits are not a commercial license; use another licensed neural provider when necessary. Never incur unauthorized charges or downgrade to robotic speech.
+
+## Universal routing — required at task start
+
+Load `../ai-provider-routing/SKILL.md` whenever selecting AI providers or executing media generation. Default routing is automatic and default cost is free; OmniRoute is optional, never an installation requirement. Respect explicit direct, local or gateway preferences and independent cost settings. This rule governs all provider calls and overrides any implied paid fallback. For neural speech, evaluate ElevenLabs, MiniMax Speech, Fish Audio and verified local alternatives according to the selected routing, rights, quality and cost. Do not require all provider accounts. Keep existing quality gates.
