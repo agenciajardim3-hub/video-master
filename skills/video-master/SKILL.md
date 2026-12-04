@@ -79,3 +79,7 @@ Evaluate `threejs-motion` before paid video generation for suitable procedural 3
 ## Free-first generative video routing
 
 For shots requiring realistic generative motion, evaluate Pavo / Agnes AI first via `../pavo-agnes-video/SKILL.md` and verify actual free availability, authorized access and output quality. Use Three.js or other programmatic tools first for suitable procedural shots. Do not assume a free API exists or incur unapproved costs. Preserve all existing quality and security gates.
+
+## Neural voice provider routing
+
+Evaluate ElevenLabs first for eligible professional narration using the quota and licensing rules in `../audio-voice/SKILL.md`. Free credits are not a commercial license; use another licensed neural provider when necessary. Never incur unauthorized charges or downgrade to robotic speech.
