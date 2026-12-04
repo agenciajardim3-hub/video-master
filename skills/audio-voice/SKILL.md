@@ -28,11 +28,11 @@ Integrates [fishaudio/fish-audio-plugin](https://github.com/fishaudio/fish-audio
 - Free-plan output is for non-commercial use only and published output requires attribution under current terms. Do not use free-plan narration in ads, client work or other commercial content. For such work, choose an appropriately licensed neural provider or an already authorized commercial plan; never purchase or upgrade without explicit approval.
 - Use an official API/SDK or supported authorized UI; check secure environment configuration (ELEVENLABS_API_KEY) or existing authenticated access before asking for assistance. Never expose or commit keys. Consult https://elevenlabs.io/pricing and https://elevenlabs.io/docs/ for current details.
 - Estimate script character count and credit use before generation, select a suitable Brazilian Portuguese voice and model, use short samples when needed, cache approved audio per scene and regenerate only defective segments. Track actual usage and avoid duplicate requests. Never exhaust quotas or switch to paid usage silently.
-- If unavailable, unsuitable or insufficiently licensed, route to Fish Audio or another verified professional neural provider with appropriate usage rights and cost. Never substitute robotic speech. Preserve the mandatory voice quality gate and disclose any unresolved validation.
+- If unavailable, unsuitable or insufficiently licensed, evaluate MiniMax Speech, Fish Audio or another verified professional neural provider with appropriate usage rights and cost. Never substitute robotic speech. Preserve the mandatory voice quality gate and disclose any unresolved validation.
 
 ## Fish Audio Workflow (TTS & Voice Cloning)
 1. **Authentication (on demand):**
-   - Check for `FISH_API_KEY` in the environment (or `.env`). If missing, ask the user to provide their Fish Audio API key from `fish.audio`. Never hardcode keys in committed files.
+   - Check for `FISH_API_KEY` in the environment (or `.env`). If missing, inspect other authorized neural providers first; request secure configuration only if necessary. Never hardcode keys in committed files.
 2. **Generate Narration:**
    - Send script chunks to `https://api.fish.audio/v1/tts` (using `reference_id` for a specific cloned/library voice, or default voice).
    - For long scripts, split by paragraph/scene so each scene gets its own `.mp3`/`.wav` file for exact video syncing.
@@ -53,3 +53,7 @@ Integrates [fishaudio/fish-audio-plugin](https://github.com/fishaudio/fish-audio
 ## Autonomous Execution and Storyboard Motion
 
 Apply the mandatory Autonomous Production & Storyboard Animation rules in `../video-master/SKILL.md`. Execute authorized supported steps directly before requesting manual intervention; preserve required approvals. When handling storyboard scenes, choose meaningful motion appropriate to the shot, not automatic uniform zoom. Disclose actual capabilities, fallback methods and unresolved validation.
+
+## MiniMax Speech and universal routing
+
+Evaluate MiniMax Speech through official API documentation at https://platform.minimax.io/ or a verified compatible authorized gateway. Check actual PT-BR voice, model, quota, cost and commercial license before generation; never assume monthly free API credits. Use secure configuration only, and apply `../ai-provider-routing/SKILL.md` to all voice calls. OmniRoute is optional. Free mode forbids unverified costs, including gateway fallback. Preserve the voice quality gate.
