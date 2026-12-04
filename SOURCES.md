@@ -28,3 +28,6 @@ O **Video Master** organiza fluxos de trabalho, integrações e boas práticas i
 - [zhuyansen/awesome-claude-video-skills](https://github.com/zhuyansen/awesome-claude-video-skills) — Awesome list de skills de vídeo para agentes.
 - [GitHub Topic: ai-filmmaking](https://github.com/topics/ai-filmmaking)
 - [GitHub Topic: video-generation-skill](https://github.com/topics/video-generation-skill)
+
+## Geração de vídeo
+- [Pavo / Agnes AI](https://app.pavo-ai.work/) — geração de vídeo; disponibilidade gratuita e termos devem ser verificados no momento de uso.
