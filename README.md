@@ -78,3 +78,7 @@ O agente vai criar o novo módulo em `skills/`, atualizar o catálogo em `skills
 ## 📜 Créditos e Licenças
 
 Veja [SOURCES.md](./SOURCES.md) para a lista completa de repositórios, autores e licenças originais que inspiram ou integram esta suite.
+
+## Narração neural econômica
+
+O módulo `audio-voice` prioriza ElevenLabs quando a franquia, a qualidade e a licença permitirem. O plano gratuito não autoriza uso comercial; para anúncios e clientes, utilize um provedor com licença adequada. Fish Audio e outras vozes neurais continuam como alternativas.
