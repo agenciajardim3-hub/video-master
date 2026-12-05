@@ -1,0 +1,13 @@
+---
+name: opencv-video
+description: Optional OpenCV workflow for Video Master audiovisual production.
+---
+
+# OpenCV
+
+Use for video analysis, scene-change detection, stabilization, optical flow, object tracking, masks and technical QC. Probe installed build and codecs, retain frame timestamps and source FPS, handle BGR/RGB and color range correctly. Validate tracking confidence, drift, false detections and representative frames; never silently crop or modify original media. Preserve source and avoid unsupported identity inference. Use FFmpeg for final audio-aware encoding when appropriate.
+
+## Integration and gates
+Use automatically only when suitable; never require the user to install every engine. Follow ../video-master/SKILL.md, ../hybrid-scene-router/SKILL.md, ../smart-render/SKILL.md, ../timeline-director/SKILL.md, ../cost-controller/SKILL.md and ../auto-quality-control/SKILL.md. Verify dependencies, current official documentation, licenses and actual incremental costs before execution. No paid calls or unauthorized installations. JSON and OmniRoute remain optional. Use deterministic rendering where applicable, cache authorized assets, inspect actual output and disclose unavailable tools or unperformed tests. Preserve source files and do not claim rendered media without evidence.
+
+Official documentation reference: https://docs.opencv.org/
