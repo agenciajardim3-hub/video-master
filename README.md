@@ -1,4 +1,4 @@
-# 🎬 VIDEO MASTER v1.6.0
+# 🎬 VIDEO MASTER v1.7.0
 
 Uma suite modular e expansível de **Agent Skills** para produção completa de vídeo e áudio com IA — compatível com **Antigravity**, **Claude Code**, **Cursor** e **Codex**.
 
@@ -148,3 +148,17 @@ Os módulos são fluxos de instruções para agentes, não um serviço executáv
 ## v1.6.0 — Procedural Visual Engine
 
 O [novo módulo](skills/procedural-visual-engine/SKILL.md) gera descrições JSON editáveis para imagens e cenas programáticas com SVG, HTML/CSS, Canvas, Fabric.js, Konva, Three.js e Lottie. Playwright pode capturar layouts e FFmpeg montar animações. A skill prioriza esses recursos quando adequados, evitando consumir créditos de geração de imagens sem necessidade. JSON por si só não gera imagens; o agente precisa de um renderizador compatível. Não é necessário OmniRoute, nem instalar todos os motores. A geração fotográfica continua disponível conforme recursos, custo e licença.
+
+## v1.7.0 — Produção de vídeo híbrida e JSON opcional
+
+Modo automático por padrão: a skill escolhe o melhor motor por cena. Modos explícitos: programático, generativo e híbrido. JSON é opcional em todos; OmniRoute também. A política de custo permanece gratuita por padrão, independente do modo criativo. Qualidade premium é obrigatória; não substituir silenciosamente realismo por slides ou zooms repetitivos.
+
+- [json-video-engine](skills/json-video-engine/SKILL.md)
+- [animation-library](skills/animation-library/SKILL.md)
+- [scene-builder](skills/scene-builder/SKILL.md)
+- [batch-video-generator](skills/batch-video-generator/SKILL.md)
+- [template-engine](skills/template-engine/SKILL.md)
+- [timeline-director](skills/timeline-director/SKILL.md)
+- [hybrid-scene-router](skills/hybrid-scene-router/SKILL.md)
+
+Bibliotecas de direção de movimento, cinema e design são definidas no módulo animation-library. Produção em lote permite reaproveitar templates e renderizar múltiplos projetos com piloto, cache, controle de recursos e validação individual. Estes módulos são instruções operacionais, não um runtime executável completo; adaptadores e presets precisam existir ou ser implementados e testados no ambiente.
