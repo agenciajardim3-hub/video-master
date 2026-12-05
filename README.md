@@ -1,4 +1,4 @@
-# 🎬 VIDEO MASTER v1.9.2
+# 🎬 VIDEO MASTER v1.9.3
 
 Uma suite modular e expansível de **Agent Skills** para produção completa de vídeo e áudio com IA — compatível com **Antigravity**, **Claude Code**, **Cursor** e **Codex**.
 
@@ -178,3 +178,7 @@ Antes de editar criativamente um vídeo enviado, transcrever a fala real com tim
 ## v1.9.2 — Colorização natural e controlada
 
 Preservar a aparência original por padrão, corrigir somente o necessário, evitar saturação/contraste agressivos e mudanças bruscas entre trechos. Comparar quadros originais e processados no mesmo instante, verificar tons de pele, detalhes de sombras e altas luzes, continuidade e espaço de cor. Correções intensas são permitidas quando justificadas e validadas. Se piorar o resultado, reduzir ou remover o filtro. Sem inspeção, preferir cores originais ou conversão técnica necessária e informar a limitação. Ver protocolo obrigatório no [orquestrador](skills/video-master/SKILL.md).
+
+## v1.9.3 — Diagnóstico e melhoria visual obrigatórios
+
+Sempre analisar a imagem real antes de corrigir. Diagnosticar por cena exposição, cores, nitidez, ruído, foco, enquadramento, estabilidade e artefatos. Corrigir apenas defeitos observados, de forma progressiva e reversível. Comparar antes/depois, preservar rostos, proporções e texturas naturais, rejeitar efeitos grotescos e reverter qualquer tratamento que piore a imagem. Inspecionar a prévia em movimento e o arquivo final, registrar decisões e informar limitações de análise. Se a imagem já estiver boa, preservar. Ver protocolo no [orquestrador](skills/video-master/SKILL.md). Regra obrigatória, não garantia de ferramentas instaladas ou testes executados.
