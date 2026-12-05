@@ -1,4 +1,4 @@
-# 🎬 VIDEO MASTER v1.9.1
+# 🎬 VIDEO MASTER v1.9.2
 
 Uma suite modular e expansível de **Agent Skills** para produção completa de vídeo e áudio com IA — compatível com **Antigravity**, **Claude Code**, **Cursor** e **Codex**.
 
@@ -174,3 +174,7 @@ Novo módulo [CSS Motion Engine](skills/css-motion-engine/SKILL.md): HTML/CSS/JS
 ## v1.9.1 — Protocolo obrigatório de edição de vídeos enviados
 
 Antes de editar criativamente um vídeo enviado, transcrever a fala real com timestamps, analisar conteúdo e imagens, planejar inserções relevantes ao trecho falado e aplicar direção de arte premium. Preservar voz, sentido, rostos, arquivos originais e proporção original por padrão. Conversões solicitadas exigem reenquadramento inteligente por cena, sem esticar, cortar elementos importantes ou substituir o vídeo por imagens aleatórias. Validar a mídia renderizada, enquadramento, sincronismo e pertinência das imagens antes de entregar. Se não houver acesso à fala ou à renderização, informar o impedimento, sem inventar transcrição ou afirmar testes não realizados. Ver protocolo completo em [video-master](skills/video-master/SKILL.md). A regra é operacional e depende das ferramentas disponíveis.
+
+## v1.9.2 — Colorização natural e controlada
+
+Preservar a aparência original por padrão, corrigir somente o necessário, evitar saturação/contraste agressivos e mudanças bruscas entre trechos. Comparar quadros originais e processados no mesmo instante, verificar tons de pele, detalhes de sombras e altas luzes, continuidade e espaço de cor. Correções intensas são permitidas quando justificadas e validadas. Se piorar o resultado, reduzir ou remover o filtro. Sem inspeção, preferir cores originais ou conversão técnica necessária e informar a limitação. Ver protocolo obrigatório no [orquestrador](skills/video-master/SKILL.md).
