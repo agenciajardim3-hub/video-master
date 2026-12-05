@@ -1,6 +1,6 @@
 {
   "name": "video-master",
-  "version": "1.8.0",
+  "version": "1.9.0",
   "description": "Suite modular de skills de IA para produção, edição, motion graphics, cortes 9:16, B-roll, clonagem de estrutura viral e áudio/voz. Inclui animação 3D programática com Three.js. Roteamento universal gratuito por padrão, com OmniRoute opcional.",
   "author": "video-master",
   "license": "MIT",
@@ -34,6 +34,17 @@
     "skills/template-engine",
     "skills/timeline-director",
     "skills/hybrid-scene-router",
-    "skills/css-motion-engine"
+    "skills/css-motion-engine",
+    "skills/manim-motion",
+    "skills/blender-python",
+    "skills/motion-canvas",
+    "skills/pixijs-motion",
+    "skills/glsl-shaders",
+    "skills/rive-motion",
+    "skills/p5-generative",
+    "skills/d3-data-motion",
+    "skills/maplibre-motion",
+    "skills/opencv-video",
+    "skills/mediapipe-tracking"
   ]
 }
