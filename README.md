@@ -1,4 +1,4 @@
-# 🎬 VIDEO MASTER v1.5.0
+# 🎬 VIDEO MASTER v1.6.0
 
 Uma suite modular e expansível de **Agent Skills** para produção completa de vídeo e áudio com IA — compatível com **Antigravity**, **Claude Code**, **Cursor** e **Codex**.
 
@@ -144,3 +144,7 @@ Não é necessário escolher uma ferramenta ou mencionar OmniRoute: depois de at
 | [cost-controller](skills/cost-controller/SKILL.md) | Bloqueio de custos não autorizados e registro de consumo |
 
 Os módulos são fluxos de instruções para agentes, não um serviço executável independente. A disponibilidade de ferramentas, cache persistente, APIs, renderização e validação depende do ambiente. Nenhuma cobrança deve ocorrer sem autorização; franquias e licenças devem ser verificadas. O gateway continua opcional.
+
+## v1.6.0 — Procedural Visual Engine
+
+O [novo módulo](skills/procedural-visual-engine/SKILL.md) gera descrições JSON editáveis para imagens e cenas programáticas com SVG, HTML/CSS, Canvas, Fabric.js, Konva, Three.js e Lottie. Playwright pode capturar layouts e FFmpeg montar animações. A skill prioriza esses recursos quando adequados, evitando consumir créditos de geração de imagens sem necessidade. JSON por si só não gera imagens; o agente precisa de um renderizador compatível. Não é necessário OmniRoute, nem instalar todos os motores. A geração fotográfica continua disponível conforme recursos, custo e licença.
