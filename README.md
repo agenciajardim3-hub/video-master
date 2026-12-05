@@ -1,4 +1,4 @@
-# 🎬 VIDEO MASTER v1.4.0
+# 🎬 VIDEO MASTER v1.5.0
 
 Uma suite modular e expansível de **Agent Skills** para produção completa de vídeo e áudio com IA — compatível com **Antigravity**, **Claude Code**, **Cursor** e **Codex**.
 
@@ -127,3 +127,20 @@ Veja [SOURCES.md](./SOURCES.md) para a lista completa de repositórios, autores 
 ## Narração neural econômica
 
 O módulo `audio-voice` prioriza ElevenLabs quando a franquia, a qualidade e a licença permitirem. O plano gratuito não autoriza uso comercial; para anúncios e clientes, utilize um provedor com licença adequada. Fish Audio e outras vozes neurais continuam como alternativas.
+
+## Produção inteligente — v1.5.0
+
+Não é necessário escolher uma ferramenta ou mencionar OmniRoute: depois de ativar a skill, peça simplesmente o vídeo desejado. O agente detecta recursos autorizados e começa automaticamente, com custo adicional zero por padrão.
+
+| Módulo | Função |
+| --- | --- |
+| [audio-director](skills/audio-director/SKILL.md) | Direção de trilhas, ambientação, efeitos e mixagem |
+| [auto-quality-control](skills/auto-quality-control/SKILL.md) | Inspeção do vídeo renderizado, correção e nova validação |
+| [asset-cache](skills/asset-cache/SKILL.md) | Cache privado de ativos e reaproveitamento de gerações |
+| [free-ai-discovery](skills/free-ai-discovery/SKILL.md) | Descoberta e verificação de provedores gratuitos |
+| [visual-consistency](skills/visual-consistency/SKILL.md) | Bíblia visual e continuidade entre cenas |
+| [zero-configuration](skills/zero-configuration/SKILL.md) | Inicialização automática sem questionário técnico ou gateway obrigatório |
+| [smart-render](skills/smart-render/SKILL.md) | Seleção de renderizador conforme hardware e recursos |
+| [cost-controller](skills/cost-controller/SKILL.md) | Bloqueio de custos não autorizados e registro de consumo |
+
+Os módulos são fluxos de instruções para agentes, não um serviço executável independente. A disponibilidade de ferramentas, cache persistente, APIs, renderização e validação depende do ambiente. Nenhuma cobrança deve ocorrer sem autorização; franquias e licenças devem ser verificadas. O gateway continua opcional.
