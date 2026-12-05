@@ -1,4 +1,4 @@
-# 🎬 VIDEO MASTER v1.8.0
+# 🎬 VIDEO MASTER v1.9.0
 
 Uma suite modular e expansível de **Agent Skills** para produção completa de vídeo e áudio com IA — compatível com **Antigravity**, **Claude Code**, **Cursor** e **Codex**.
 
@@ -166,3 +166,7 @@ Bibliotecas de direção de movimento, cinema e design são definidas no módulo
 ## v1.8.0 — CSS Motion Engine
 
 Novo módulo [CSS Motion Engine](skills/css-motion-engine/SKILL.md): HTML/CSS/JS, animações CSS, GSAP opcional, SVG, perspectiva, máscaras, partículas, tipografia cinética e transições premium. Renderização determinística por frame com Playwright e FFmpeg quando disponíveis; integração com JSON opcional, Three.js, Remotion e HyperFrames. O modo automático escolhe o motor por cena; CSS e OmniRoute não são obrigatórios. Prioriza qualidade e custo adicional zero, sem cobrar sem autorização. As bibliotecas de efeitos são receitas de direção e implementação, não presets executáveis já instalados; renderizadores e resultados precisam ser testados no ambiente.
+
+## v1.9.0 — Motores visuais avançados
+
+11 módulos opcionais: [manim-motion](skills/manim-motion/SKILL.md), [blender-python](skills/blender-python/SKILL.md), [motion-canvas](skills/motion-canvas/SKILL.md), [pixijs-motion](skills/pixijs-motion/SKILL.md), [glsl-shaders](skills/glsl-shaders/SKILL.md), [rive-motion](skills/rive-motion/SKILL.md), [p5-generative](skills/p5-generative/SKILL.md), [d3-data-motion](skills/d3-data-motion/SKILL.md), [maplibre-motion](skills/maplibre-motion/SKILL.md), [opencv-video](skills/opencv-video/SKILL.md), [mediapipe-tracking](skills/mediapipe-tracking/SKILL.md). Seleção automática conforme cena, hardware, qualidade e custo; não é necessário instalar todos os motores. JSON e OmniRoute permanecem opcionais. As integrações são instruções operacionais, não instalações ou adaptadores executáveis já testados. Verificar dependências, licenças, custos e saída real antes de entregar.
