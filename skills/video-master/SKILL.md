@@ -108,3 +108,7 @@ Load `../procedural-visual-engine/SKILL.md` for suitable images, graphics and sc
 ## v1.7 optional video production workflow
 
 Start with ../hybrid-scene-router/SKILL.md: auto is default; programmable, generative and hybrid are explicit alternatives. Creative mode and cost policy are independent. JSON and OmniRoute are optional; never ask users to select technical engines by default. Load ../scene-builder/SKILL.md and ../timeline-director/SKILL.md for multi-scene productions; use ../json-video-engine/SKILL.md when a declarative timeline is beneficial. Load ../animation-library/SKILL.md for reusable motion, cinematic and design presets; ../template-engine/SKILL.md for reusable layouts; ../batch-video-generator/SKILL.md for explicitly requested multiple outputs. Prioritize premium visual quality, not savings at any cost. Preserve natural varied motion, lighting, depth, tasteful typography, neural narration, audio direction and mandatory QC. No silent downgrade or paid calls. Report actual execution and limitations. These modules define workflows, not guaranteed installed executable engines.
+
+## CSS motion integration — v1.8
+
+Load ../css-motion-engine/SKILL.md when CSS/HTML/JS motion, kinetic typography, overlays, editorial layouts or 2.5D effects fit the shot. CSS and JSON are optional; choose automatically by visual quality, runtime and verified cost. Use a shared deterministic frame clock, preview and inspect real output, preserve typography and audio quality, and never silently substitute inferior motion. No paid dependencies without approval.
