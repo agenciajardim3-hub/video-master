@@ -43,3 +43,16 @@ O **Video Master** organiza fluxos de trabalho, integrações e boas práticas i
 
 ## CSS Motion Engine — v1.8
 - [CSS animations](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_animations), [Web Animations API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Animations_API), [GSAP](https://gsap.com/docs/v3/), [Playwright](https://playwright.dev/), [FFmpeg](https://ffmpeg.org/documentation.html). Optional engines; verify availability, current license and compatibility before use.
+
+## Motores visuais avançados v1.9
+- [manim-motion](skills/manim-motion/SKILL.md): referência oficial e condições de uso no módulo.
+- [blender-python](skills/blender-python/SKILL.md): referência oficial e condições de uso no módulo.
+- [motion-canvas](skills/motion-canvas/SKILL.md): referência oficial e condições de uso no módulo.
+- [pixijs-motion](skills/pixijs-motion/SKILL.md): referência oficial e condições de uso no módulo.
+- [glsl-shaders](skills/glsl-shaders/SKILL.md): referência oficial e condições de uso no módulo.
+- [rive-motion](skills/rive-motion/SKILL.md): referência oficial e condições de uso no módulo.
+- [p5-generative](skills/p5-generative/SKILL.md): referência oficial e condições de uso no módulo.
+- [d3-data-motion](skills/d3-data-motion/SKILL.md): referência oficial e condições de uso no módulo.
+- [maplibre-motion](skills/maplibre-motion/SKILL.md): referência oficial e condições de uso no módulo.
+- [opencv-video](skills/opencv-video/SKILL.md): referência oficial e condições de uso no módulo.
+- [mediapipe-tracking](skills/mediapipe-tracking/SKILL.md): referência oficial e condições de uso no módulo.
