@@ -88,3 +88,15 @@ Evaluate ElevenLabs first for eligible professional narration using the quota an
 ## Universal routing — required at task start
 
 Load `../ai-provider-routing/SKILL.md` whenever selecting AI providers or executing media generation. Default routing is automatic and default cost is free; OmniRoute is optional, never an installation requirement. Respect explicit direct, local or gateway preferences and independent cost settings. This rule governs all provider calls and overrides any implied paid fallback. For neural speech, evaluate ElevenLabs, MiniMax Speech, Fish Audio and verified local alternatives according to the selected routing, rights, quality and cost. Do not require all provider accounts. Keep existing quality gates.
+
+## v1.5 production lifecycle (mandatory when applicable)
+
+1. Start with `../zero-configuration/SKILL.md` and `../cost-controller/SKILL.md`; apply automatic routing and free cost defaults without asking for technical choices. Load `../ai-provider-routing/SKILL.md` and `../free-ai-discovery/SKILL.md` when selecting providers.
+2. Plan shots and load `../visual-consistency/SKILL.md` for multi-shot projects. Maintain a private reference manifest.
+3. Apply `../asset-cache/SKILL.md` before generation or regeneration; use only verified compatible assets.
+4. Select scene engines and output pipeline with `../smart-render/SKILL.md`; preserve animation and typography quality gates.
+5. For audio production load `../audio-director/SKILL.md` and `../audio-voice/SKILL.md` as appropriate; verify rights, voice quality and mixing.
+6. Before final delivery load `../auto-quality-control/SKILL.md`, inspect actual rendered media, repair targeted failures within approved budget and report evidence. Never label unverified output as passing.
+7. Report actual providers, tools, costs, cache usage, validation status and unresolved blockers. Existing quality, privacy and approval rules remain in force.
+
+These are agent workflows, not a guarantee of installed runtime capabilities. Use only available tools and disclose incomplete work.
