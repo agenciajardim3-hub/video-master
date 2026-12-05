@@ -37,3 +37,6 @@ O **Video Master** organiza fluxos de trabalho, integrações e boas práticas i
 - [MiniMax](https://platform.minimax.io/) — áudio/vídeo; verificar acesso e custo.
 - [WAN](https://github.com/Wan-Video) — modelos de vídeo, verificar requisitos e licença.
 - O OmniRoute é opcional; consulte a documentação da instância instalada pelo usuário.
+
+## Imagens e cenas programáticas
+- [SVG](https://www.w3.org/TR/SVG2/), [Canvas](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API), [Fabric.js](https://fabricjs.com/), [Konva](https://konvajs.org/), [Lottie](https://github.com/airbnb/lottie-web), [Playwright](https://playwright.dev/) — motores e ferramentas opcionais; verificar compatibilidade e licenças.
