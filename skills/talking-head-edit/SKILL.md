@@ -39,3 +39,7 @@ Consolidates best practices from `video-edit-skill`, `OneTake`, `agent-video-edi
 ## Mandatory Typography & Caption Quality Gate
 
 Follow the full typography and caption quality gate in `../video-master/SKILL.md` whenever creating, styling or rendering on-screen text. Do not finalize a render with oversized, clipped, overlapping or unvalidated captions. Preserve the user's requested caption behavior and intentional artistic styling.
+
+## Mandatory uploaded-video gate — v1.9.1
+
+Follow the complete source-video editorial protocol in ../video-master/SKILL.md before editing uploaded video. Transcribe actual speech with timestamps and analyze source frames before selecting visuals. Link each insert to the spoken idea and preserve source meaning, voice and important on-screen content. Premium visual design is mandatory for creative edits. Preserve source display ratio/orientation by default; requested conversion requires shot-aware proportional recomposition, never stretching, blind cropping or unrelated replacement. Inspect actual rendered output and repair defects before delivery. If transcription or validation is unavailable, disclose the blocker rather than fabricate or claim a pass. Respect narrowly requested edits, original assets, privacy and free-first cost policy.
