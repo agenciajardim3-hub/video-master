@@ -40,3 +40,6 @@ O **Video Master** organiza fluxos de trabalho, integrações e boas práticas i
 
 ## Imagens e cenas programáticas
 - [SVG](https://www.w3.org/TR/SVG2/), [Canvas](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API), [Fabric.js](https://fabricjs.com/), [Konva](https://konvajs.org/), [Lottie](https://github.com/airbnb/lottie-web), [Playwright](https://playwright.dev/) — motores e ferramentas opcionais; verificar compatibilidade e licenças.
+
+## CSS Motion Engine — v1.8
+- [CSS animations](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_animations), [Web Animations API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Animations_API), [GSAP](https://gsap.com/docs/v3/), [Playwright](https://playwright.dev/), [FFmpeg](https://ffmpeg.org/documentation.html). Optional engines; verify availability, current license and compatibility before use.
