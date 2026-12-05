@@ -100,3 +100,7 @@ Load `../ai-provider-routing/SKILL.md` whenever selecting AI providers or execut
 7. Report actual providers, tools, costs, cache usage, validation status and unresolved blockers. Existing quality, privacy and approval rules remain in force.
 
 These are agent workflows, not a guarantee of installed runtime capabilities. Use only available tools and disclose incomplete work.
+
+## Procedural visual routing — v1.6
+
+Load `../procedural-visual-engine/SKILL.md` for suitable images, graphics and scenes before consuming generative image credits. Choose a compatible JSON-to-visual renderer automatically, preserve editable scene source, use cache and validate actual rendered output. Do not force procedural visuals for photorealistic subjects or claim JSON alone generates media. Preserve existing quality, cost, privacy and optional-gateway rules.
