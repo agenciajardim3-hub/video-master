@@ -38,3 +38,7 @@ Validate JSON, render a preview, inspect actual bounds, readability, safe areas,
 ## v1.7 optional video routing
 
 Procedural JSON is optional, never mandatory. Load ../hybrid-scene-router/SKILL.md before selecting a scene engine. Prefer procedural only when matching intended quality; do not substitute it for realistic action when unsuitable. For timelines and batch output consult ../json-video-engine/SKILL.md and ../batch-video-generator/SKILL.md.
+
+## CSS motion integration — v1.8
+
+Load ../css-motion-engine/SKILL.md when CSS/HTML/JS motion, kinetic typography, overlays, editorial layouts or 2.5D effects fit the shot. CSS and JSON are optional; choose automatically by visual quality, runtime and verified cost. Use a shared deterministic frame clock, preview and inspect real output, preserve typography and audio quality, and never silently substitute inferior motion. No paid dependencies without approval.
