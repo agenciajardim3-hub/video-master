@@ -1,4 +1,4 @@
-# 🎬 VIDEO MASTER v1.7.0
+# 🎬 VIDEO MASTER v1.8.0
 
 Uma suite modular e expansível de **Agent Skills** para produção completa de vídeo e áudio com IA — compatível com **Antigravity**, **Claude Code**, **Cursor** e **Codex**.
 
@@ -162,3 +162,7 @@ Modo automático por padrão: a skill escolhe o melhor motor por cena. Modos exp
 - [hybrid-scene-router](skills/hybrid-scene-router/SKILL.md)
 
 Bibliotecas de direção de movimento, cinema e design são definidas no módulo animation-library. Produção em lote permite reaproveitar templates e renderizar múltiplos projetos com piloto, cache, controle de recursos e validação individual. Estes módulos são instruções operacionais, não um runtime executável completo; adaptadores e presets precisam existir ou ser implementados e testados no ambiente.
+
+## v1.8.0 — CSS Motion Engine
+
+Novo módulo [CSS Motion Engine](skills/css-motion-engine/SKILL.md): HTML/CSS/JS, animações CSS, GSAP opcional, SVG, perspectiva, máscaras, partículas, tipografia cinética e transições premium. Renderização determinística por frame com Playwright e FFmpeg quando disponíveis; integração com JSON opcional, Three.js, Remotion e HyperFrames. O modo automático escolhe o motor por cena; CSS e OmniRoute não são obrigatórios. Prioriza qualidade e custo adicional zero, sem cobrar sem autorização. As bibliotecas de efeitos são receitas de direção e implementação, não presets executáveis já instalados; renderizadores e resultados precisam ser testados no ambiente.
