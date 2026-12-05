@@ -1,6 +1,6 @@
 {
   "name": "video-master",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "description": "Suite modular de skills de IA para produção, edição, motion graphics, cortes 9:16, B-roll, clonagem de estrutura viral e áudio/voz. Inclui animação 3D programática com Three.js. Roteamento universal gratuito por padrão, com OmniRoute opcional.",
   "author": "video-master",
   "license": "MIT",
@@ -17,6 +17,14 @@
     "skills/skill-importer",
     "skills/threejs-motion",
     "skills/pavo-agnes-video",
-    "skills/ai-provider-routing"
+    "skills/ai-provider-routing",
+    "skills/audio-director",
+    "skills/auto-quality-control",
+    "skills/asset-cache",
+    "skills/free-ai-discovery",
+    "skills/visual-consistency",
+    "skills/zero-configuration",
+    "skills/smart-render",
+    "skills/cost-controller"
   ]
 }
