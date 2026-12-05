@@ -29,3 +29,7 @@ OmniRoute is OPTIONAL. Never require a gateway, VPS, Docker, a particular provid
 
 ## Output and validation
 Report selected routing/cost mode, actual provider and model for each modality, estimated and observed charges where known, license suitability, verified files and any blockers. Preserve the orchestrator's voice, captions, storyboard and autonomy gates. Never claim an installed integration, successful generation or tested API without evidence.
+
+## Mandatory production controls
+
+Load ../zero-configuration/SKILL.md, ../cost-controller/SKILL.md and ../free-ai-discovery/SKILL.md for provider selection. Check ../asset-cache/SKILL.md before generating a duplicate asset. No gateway is required; do not ask about one merely because absent. Block all unverified or paid fallback calls in free mode.
