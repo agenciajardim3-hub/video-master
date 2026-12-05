@@ -34,3 +34,7 @@ This is a Video Master scene convention, not a native schema shared by all rende
 
 ## Quality and deliverables
 Validate JSON, render a preview, inspect actual bounds, readability, safe areas, colors, assets and representative animation frames. Repair defects and re-render. Export source JSON plus actual PNG/SVG or MP4 when supported, with dimensions, engine, asset provenance and validation status. Do not claim an image or video was rendered if only JSON was produced. Follow ../video-master/SKILL.md, ../smart-render/SKILL.md, ../asset-cache/SKILL.md and ../auto-quality-control/SKILL.md. OmniRoute is optional; no technical setup questionnaire by default.
+
+## v1.7 optional video routing
+
+Procedural JSON is optional, never mandatory. Load ../hybrid-scene-router/SKILL.md before selecting a scene engine. Prefer procedural only when matching intended quality; do not substitute it for realistic action when unsuitable. For timelines and batch output consult ../json-video-engine/SKILL.md and ../batch-video-generator/SKILL.md.
