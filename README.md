@@ -1,4 +1,4 @@
-# 🎬 VIDEO MASTER v1.9.0
+# 🎬 VIDEO MASTER v1.9.1
 
 Uma suite modular e expansível de **Agent Skills** para produção completa de vídeo e áudio com IA — compatível com **Antigravity**, **Claude Code**, **Cursor** e **Codex**.
 
@@ -170,3 +170,7 @@ Novo módulo [CSS Motion Engine](skills/css-motion-engine/SKILL.md): HTML/CSS/JS
 ## v1.9.0 — Motores visuais avançados
 
 11 módulos opcionais: [manim-motion](skills/manim-motion/SKILL.md), [blender-python](skills/blender-python/SKILL.md), [motion-canvas](skills/motion-canvas/SKILL.md), [pixijs-motion](skills/pixijs-motion/SKILL.md), [glsl-shaders](skills/glsl-shaders/SKILL.md), [rive-motion](skills/rive-motion/SKILL.md), [p5-generative](skills/p5-generative/SKILL.md), [d3-data-motion](skills/d3-data-motion/SKILL.md), [maplibre-motion](skills/maplibre-motion/SKILL.md), [opencv-video](skills/opencv-video/SKILL.md), [mediapipe-tracking](skills/mediapipe-tracking/SKILL.md). Seleção automática conforme cena, hardware, qualidade e custo; não é necessário instalar todos os motores. JSON e OmniRoute permanecem opcionais. As integrações são instruções operacionais, não instalações ou adaptadores executáveis já testados. Verificar dependências, licenças, custos e saída real antes de entregar.
+
+## v1.9.1 — Protocolo obrigatório de edição de vídeos enviados
+
+Antes de editar criativamente um vídeo enviado, transcrever a fala real com timestamps, analisar conteúdo e imagens, planejar inserções relevantes ao trecho falado e aplicar direção de arte premium. Preservar voz, sentido, rostos, arquivos originais e proporção original por padrão. Conversões solicitadas exigem reenquadramento inteligente por cena, sem esticar, cortar elementos importantes ou substituir o vídeo por imagens aleatórias. Validar a mídia renderizada, enquadramento, sincronismo e pertinência das imagens antes de entregar. Se não houver acesso à fala ou à renderização, informar o impedimento, sem inventar transcrição ou afirmar testes não realizados. Ver protocolo completo em [video-master](skills/video-master/SKILL.md). A regra é operacional e depende das ferramentas disponíveis.
