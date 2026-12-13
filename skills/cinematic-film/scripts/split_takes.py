@@ -116,7 +116,9 @@ def main():
     for take in script["takes"]:
         wav = tdir / f"{take['take']}.wav"
         if not wav.exists():
-            sys.exit(f"missing take: {wav}")
+            sys.exit(f"missing take: {wav}\n"
+                     "record every take first: tts_say.py --project <folder> (needs espeak-ng or macOS say), "
+                     "or save your own recordings as audio/takes/<take>.wav")
         sil, total = silences(wav)
         speech_start = sil[0][1] if sil and sil[0][0] < 0.05 else 0.0
         speech_end = sil[-1][0] if sil and sil[-1][1] >= total - 0.05 else total

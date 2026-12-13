@@ -35,6 +35,21 @@ This module is governed by the Video Master voice, source-analysis, restrained c
 
 Needs Python 3.9+, `pip install skia-python numpy pillow` (scipy optional) and ffmpeg. Run `scripts/check_setup.py` first; on Linux or Windows, also run `scripts/get_fonts.py` per project. All commands take `--project <folder>`.
 
+**System packages (Linux):** `skia-python` needs EGL/GL at import time, and the scratch voice needs espeak-ng. On Debian/Ubuntu install them with `sudo apt-get install -y libegl1 libgl1 espeak-ng`. Without `libegl1`, `import skia` fails with `libEGL.so.1: cannot open shared object file`. macOS uses the built-in `say` and needs nothing extra. Windows needs a TTS command via `--cmd`, or espeak-ng installed separately.
+
+## Quick test (run before a real film)
+
+Two minutes confirms the machine can render. It uses the template and a scratch voice:
+
+```bash
+python3 scripts/new_project.py smoke && python3 scripts/check_setup.py
+python3 scripts/tts_say.py --project smoke && python3 scripts/split_takes.py --project smoke && python3 scripts/build_narration.py --project smoke
+python3 scripts/render.py --project smoke --size 640x360 --out out/smoke.mp4 --audio audio/narration.m4a
+ffprobe -v error -show_entries format=duration -of csv=p=0 smoke/out/smoke.mp4
+```
+
+Success is an MP4 whose duration is about 25 seconds. Then look at one still from `render.py --probe` before going further. Delete `smoke/` afterwards.
+
 ## Pick the film
 
 | Kind | Look | Images | Typical items |
@@ -72,7 +87,7 @@ Stop for the user's approval at the four gates (marked **Gate**).
 6. **Scene.** Write `scene.py`: lay out the board in clusters per section, add items on `doc.L`/`doc.W` times, then camera and spotlight keys (`film.shot`). Read `references/film.md`. Both shipped projects show the patterns: `assets/template/scene.py` (explainer, studio look) and `assets/wright-flyer/scene.py` (documentary, every item type).
 7. **Look test.** Run `render.py --probe` on one still per line at 1280x720 and look at all of them, then `--strip` on every big camera move. **Gate:** show the user stills of the opening and the look.
 8. **Draft.** Render the first 30 seconds at 1280x720 with the scratch voice. **Gate:** the user watches it.
-9. **Final voice.** Record it with any TTS or a person (`references/voice.md`). Run split, build, and probes again; nothing in the scene changes.
+9. **Final voice.** Record it with any TTS or a person (`references/voice.md`). Run split, build, and probes again; nothing in the scene changes. Check the licence and terms of any online voice before publishing: online services such as edge-tts (Microsoft Edge voices, LGPL-3.0 package) have their own service terms, separate from this skill's MIT licence. Never publish the scratch voice as final narration.
 10. **Sound.** Run `render.py --cues`, then `build_sfx.py`, then `mix_soundtrack.py`, adding a score if wanted. Read `references/sound.md`.
 11. **Finish.** Do the full render, then `burn_captions.py` and the SRT. Read `references/performance.md` before rendering at 1440p or 4K. Hand over `credits.md` with the film.
 
@@ -89,7 +104,7 @@ Look at the stills before you claim anything works. These are the mistakes that 
 
 ## Shipped projects
 
-- `assets/template/`: "From Cherry to Cup", a 25 second explainer in the studio look, made of cards, arrows and a counter, with no images. `new_project.py my-film` copies it. Give it a scratch voice and it renders.
+- `assets/template/`: "From Cherry to Cup", a 25 second explainer in the studio look, made of cards, arrows and a counter, with no images. `new_project.py my-film` copies it. It needs a narration track to render: the scratch voice from `tts_say.py` is enough for timing, and it is not the final voice.
 - `assets/wright-flyer/`: "Twelve Seconds", a 90 second documentary about the first flight and the $50,000 rival who crashed twice. It uses seven public-domain photos, the US map, two typeset documents and every item type.
 
 ```bash
