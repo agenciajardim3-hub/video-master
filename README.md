@@ -102,8 +102,9 @@ If a user asks you to install this repository:
 | **`viral-clone-dsl`** | Desconstrói vídeos de referência, edição ancorada em palavras e geração de variações em lote | `hypit-ai/hypit` |
 | **`collage-broll`** | Gera cenas de apoio (B-roll) em estilo colagem digital / recorte de papel animado a partir de imagens e prints | `GBRO Collage B-Roll` |
 | **`davinci-resolve`** | Cortes por transcrição e ritmo de vlog integrados ao DaVinci Resolve | `appariciojunior/video-editor-skills` |
-| **`audio-voice`** | Narração (TTS), clonagem de voz e tratamento de áudio com ElevenLabs, MiniMax Speech, Fish Audio + FFmpeg | `fishaudio/fish-audio-plugin` |
+| **`audio-voice`** | Narração (TTS), clonagem de voz e tratamento de áudio com ElevenLabs, MiniMax Speech, Fish Audio, edge-tts + FFmpeg | `fishaudio/fish-audio-plugin`, `rany2/edge-tts` |
 | **`threejs-motion`** | Animação 3D/2.5D programática, cenas, partículas, produtos e câmera com renderização local quando disponível | Three.js + FFmpeg / Remotion |
+| **`cinematic-film`** | Documentários e explainers narrados, desenhados em código sobre um painel cinematográfico com câmera contínua e eventos sincronizados à fala | `Moh4696/cinematic-skill` (MIT) |
 | **`pavo-agnes-video`** | Geração de vídeo realista com prioridade para modelos gratuitos da Agnes na Pavo, quando disponíveis | Pavo / Agnes AI |
 | **`ai-provider-routing`** | Roteamento universal de IA, modo gratuito, direto, local e OmniRoute opcional | Provedores nativos e APIs oficiais |
 | **`skill-importer`** | ➕ Importa novas skills de repositórios do GitHub ou cria módulos novos e registra no `video-master` | Expansão contínua |

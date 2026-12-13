@@ -1,6 +1,6 @@
 ---
 name: video-master
-description: Master orchestrator for AI video and audio production. Routes requests across talking-head editing, 9:16 shorts repurposing, Remotion motion graphics, HyperFrames HTML video, Hypit viral workflow cloning, collage B-roll, DaVinci Resolve transcript editing, Fish Audio voice/TTS, and importing new video skills. Use whenever the user asks to edit, generate, repurpose, animate, narrate, or automate video/audio workflows.
+description: Master orchestrator for AI video and audio production. Routes requests across talking-head editing, 9:16 shorts repurposing, Remotion motion graphics, HyperFrames HTML video, Hypit viral workflow cloning, collage B-roll, DaVinci Resolve transcript editing, code-drawn cinematic films, neural TTS including edge-tts, Fish Audio voice/TTS, and importing new video skills. Use whenever the user asks to edit, generate, repurpose, animate, narrate, or automate video/audio workflows.
 ---
 
 # Video Master (Orchestrator)
@@ -24,6 +24,7 @@ Read **only** the `SKILL.md` file(s) needed for the current task (located in sib
 | Text-to-speech (TTS), voice cloning, narration, or audio cleanup/mastering (Fish Audio + FFmpeg) | `../audio-voice/SKILL.md` |
 | Generative realistic motion, text-to-video or image-to-video with free-first Agnes models | `../pavo-agnes-video/SKILL.md` |
 | Universal native/direct/local AI provider discovery, free-first routing and optional OmniRoute | `../ai-provider-routing/SKILL.md` |
+| Narrated cinematic documentary/explainer built as a code-drawn world with one continuous camera move and word-synced visual beats | `../cinematic-film/SKILL.md` |
 | Import a new GitHub video/audio skill into Video Master or author a new module from scratch | `../skill-importer/SKILL.md` |
 
 ## Mandatory Voice Quality Gate (No Silent Downgrade)
@@ -83,7 +84,7 @@ For shots requiring realistic generative motion, evaluate Pavo / Agnes AI first 
 
 ## Neural voice provider routing
 
-Evaluate ElevenLabs first for eligible professional narration using the quota and licensing rules in `../audio-voice/SKILL.md`. Free credits are not a commercial license; use another licensed neural provider when necessary. Never incur unauthorized charges or downgrade to robotic speech.
+Evaluate ElevenLabs first for eligible professional narration using the quota and licensing rules in `../audio-voice/SKILL.md`. When a free, keyless online option is suitable, consider `edge-tts` (https://github.com/rany2/edge-tts): it exposes Microsoft Edge online neural voices through a Python package/CLI, writes MP3 and optional SRT, and requires no API key. Install on demand (`python -m pip install edge-tts`); inspect available voices with `edge-tts --list-voices`, confirm the selected voice exists, and generate a short pt-BR sample before full narration, for example `edge-tts --voice pt-BR-AntonioNeural --text "Texto de teste." --write-media output/audio/teste.mp3`. Voice names and service behavior may change. This depends on an online service, not local/offline synthesis; do not send sensitive text without authorization. Check the project and service usage terms, including commercial rights, before publishing. Review a sample for naturalness, pronunciation, prosody and artifacts; edge-tts is a candidate neural voice, not an automatic quality pass. If it fails the mandatory voice gate, try another authorized provider. Free credits are not a commercial license; never incur unauthorized charges or silently downgrade to robotic speech.
 
 ## Universal routing — required at task start
 
