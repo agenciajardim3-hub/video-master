@@ -44,11 +44,12 @@ Two minutes confirms the machine can render. It uses the template and a scratch 
 ```bash
 python3 scripts/new_project.py smoke && python3 scripts/check_setup.py
 python3 scripts/tts_say.py --project smoke && python3 scripts/split_takes.py --project smoke && python3 scripts/build_narration.py --project smoke
+python3 scripts/prep_assets.py --project smoke
 python3 scripts/render.py --project smoke --size 640x360 --out out/smoke.mp4 --audio audio/narration.m4a
 ffprobe -v error -show_entries format=duration -of csv=p=0 smoke/out/smoke.mp4
 ```
 
-Success is an MP4 whose duration is about 25 seconds. Then look at one still from `render.py --probe` before going further. Delete `smoke/` afterwards.
+Without `prep_assets.py`, `render.py` fails because the textures are missing. In one test the parallel render then hung for minutes with no error, so run it before the render and stop if it hangs. Success is an MP4 whose duration is about 25 seconds. Then look at one still from `render.py --probe` before going further. Delete `smoke/` afterwards.
 
 ## Pick the film
 
