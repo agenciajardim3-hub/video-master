@@ -26,6 +26,7 @@ Read **only** the `SKILL.md` file(s) needed for the current task (located in sib
 | Universal native/direct/local AI provider discovery, free-first routing and optional OmniRoute | `../ai-provider-routing/SKILL.md` |
 | Narrated cinematic documentary/explainer built as a code-drawn world with one continuous camera move and word-synced visual beats | `../cinematic-film/SKILL.md` |
 | Import a new GitHub video/audio skill into Video Master or author a new module from scratch | `../skill-importer/SKILL.md` |
+| Discover external visual styles, motion design references or the 1:N catalog; safely route or import reviewed third-party skills | `../external-style-catalog/SKILL.md` |
 
 ## Mandatory Voice Quality Gate (No Silent Downgrade)
 
