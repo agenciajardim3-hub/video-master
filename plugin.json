@@ -1,6 +1,6 @@
 {
   "name": "video-master",
-  "version": "1.9.3",
+  "version": "1.9.4",
   "description": "Suite modular de skills para produção de vídeo e áudio com IA, incluindo documentários cinematográficos desenhados por código, narração neural e animação 3D programática. Roteamento gratuito por padrão; OmniRoute opcional.",
   "author": "video-master",
   "license": "MIT",
@@ -46,6 +46,7 @@
     "skills/maplibre-motion",
     "skills/opencv-video",
     "skills/mediapipe-tracking",
-    "skills/cinematic-film"
+    "skills/cinematic-film",
+    "skills/external-style-catalog"
   ]
 }
