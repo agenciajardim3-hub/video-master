@@ -1,4 +1,4 @@
-# 🎬 VIDEO MASTER v1.9.3
+# 🎬 VIDEO MASTER v1.9.4
 
 Uma suite modular e expansível de **Agent Skills** para produção completa de vídeo e áudio com IA — compatível com **Antigravity**, **Claude Code**, **Cursor** e **Codex**.
 
@@ -183,3 +183,7 @@ Preservar a aparência original por padrão, corrigir somente o necessário, evi
 ## v1.9.3 — Diagnóstico e melhoria visual obrigatórios
 
 Sempre analisar a imagem real antes de corrigir. Diagnosticar por cena exposição, cores, nitidez, ruído, foco, enquadramento, estabilidade e artefatos. Corrigir apenas defeitos observados, de forma progressiva e reversível. Comparar antes/depois, preservar rostos, proporções e texturas naturais, rejeitar efeitos grotescos e reverter qualquer tratamento que piore a imagem. Inspecionar a prévia em movimento e o arquivo final, registrar decisões e informar limitações de análise. Se a imagem já estiver boa, preservar. Ver protocolo no [orquestrador](skills/video-master/SKILL.md). Regra obrigatória, não garantia de ferramentas instaladas ou testes executados.
+
+## v1.9.4 — Catálogo externo de estilos
+
+Novo módulo [external-style-catalog](skills/external-style-catalog/SKILL.md): descoberta e roteamento de referências externas, incluindo o catálogo 1:N de Gabriel Sartori (168 entradas anunciadas em 15/12/2026). Inclui links das cinco categorias, 15 referências individuais e direcionamento para motores já existentes. Arquivos originais protegidos por login não foram importados; o módulo não é uma cópia nem uma instalação dessas 168 peças. Importações futuras exigem acesso autorizado, revisão e licença compatível. Todos os módulos e protocolos anteriores foram preservados.
