@@ -60,3 +60,6 @@ O **Video Master** organiza fluxos de trabalho, integrações e boas práticas i
 - [maplibre-motion](skills/maplibre-motion/SKILL.md): referência oficial e condições de uso no módulo.
 - [opencv-video](skills/opencv-video/SKILL.md): referência oficial e condições de uso no módulo.
 - [mediapipe-tracking](skills/mediapipe-tracking/SKILL.md): referência oficial e condições de uso no módulo.
+
+## Catálogo externo de estilos — v1.9.4
+- [1:N / Gabriel Sartori](https://gsartori.com/skills) e [kits](https://gsartori.com/kits): referências externas de descoberta. Licença de redistribuição dos arquivos não verificada; nenhum conteúdo protegido foi copiado. O módulo `external-style-catalog` contém instruções originais e links, não código ou prompts de terceiros.
